@@ -1,6 +1,11 @@
 # pm_miniriset_4243550002
 
-A new Flutter project.
+Mini Riset Pemrograman Mobile: Dialog Konfirmasi vs SnackBar Urungkan
+
+Prototipe Flutter untuk eksperimen within-subject yang membandingkan dua pola penanganan aksi hapus item pada daftar:
+
+Varian A: dialog konfirmasi (AlertDialog) sebelum item dihapus.
+Varian B: item langsung terhapus, lalu SnackBar menampilkan tombol Urungkan.
 
 ## Getting Started
 
